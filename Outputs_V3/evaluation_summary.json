@@ -1,0 +1,17 @@
+{
+  "n_samples": 7127,
+  "n_feasible": 7127,
+  "feasibility_rate_%": 100.0,
+  "mean_optimality_gap_%": 2.7307093493011287e-15,
+  "median_optimality_gap_%": -0.001229151774166547,
+  "max_optimality_gap_%": 3.8422585376733474,
+  "delta_q_mvar": 1.0608635906651382,
+  "zamzam_delta_q_mvar": 1.58,
+  "avg_opf_time_ms": 100.0,
+  "avg_our_method_time_ms": 8.458937604413622,
+  "speedup_factor": 11.821815537192634,
+  "zamzam_speedup_factor": 9.49,
+  "mean_pg_error_mw": NaN,
+  "mean_qg_error_mvar": NaN,
+  "mean_vm_error_pu": NaN
+}
